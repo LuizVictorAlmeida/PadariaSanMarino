@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Padaria San Marino — Pães, Restaurante &amp; Pizzaria | Rua Santa Cruz, 994</title>
+  <title>San Marino Pães e Doces — Padaria, Restaurante &amp; Pizzaria | Rua Santa Cruz, 994</title>
   <meta
     name="description"
-    content="San Marino Pães e Doces na Rua Santa Cruz, 994 — Vila Mariana. Padaria, café na chapa, almoço buffet e à la carte, confeitaria e pizzaria à noite. Aberta todos os dias das 6h às 21h30."
+    content="San Marino Pães e Doces na esquina da Rua Santa Cruz, 994 com Rua Sucupira — Vila Mariana. Padaria, café na chapa, almoço buffet, confeitaria, pizzaria à noite e estacionamento na porta."
   />
-  <meta name="theme-color" content="#1e1815" />
+  <meta name="theme-color" content="#5c1d30" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Nunito:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
@@ -20,22 +20,24 @@
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#topo" class="brand">
-        <span class="brand-mark">SM</span>
-        <span class="brand-copy">
-          <strong>San Marino</strong>
-          <small>Padaria · Restaurante · Pizzaria</small>
+      <a href="#topo" class="brand" aria-label="San Marino Pães e Doces — Início">
+        <span class="sm-logo-plaque">
+          <svg viewBox="0 0 210 72" class="sm-logo-svg" role="img" aria-label="San Marino Pães e Doces">
+            <text x="61" y="21" fill="#ffffff" font-family="'Nunito', 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="22" letter-spacing="-0.4">San</text>
+            <text x="8" y="53" fill="#ffffff" font-family="'Nunito', 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="44" letter-spacing="-1.2">Marino</text>
+            <text x="86" y="67" fill="#d8b574" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="11.5" letter-spacing="1.4">PÃES E DOCES</text>
+          </svg>
         </span>
       </a>
 
       <nav class="desktop-nav" aria-label="Navegação principal">
         <a href="#momentos">Do Café à Pizza</a>
         <a href="#confeitaria">Confeitaria &amp; Encomendas</a>
-        <a href="#local">Rua Santa Cruz, 994</a>
+        <a href="#local">Santa Cruz × Sucupira</a>
       </nav>
 
       <div class="header-actions">
-        <a href="#encomenda" class="btn btn-primary btn-sm">Encomendar</a>
+        <a href="#encomenda" class="btn btn-gold btn-sm">Encomendar</a>
         <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileNav">
           <span></span><span></span><span></span>
         </button>
@@ -55,6 +57,7 @@
   <main id="topo">
     <!-- Hero -->
     <section class="hero">
+      <div class="hero-accent-bar" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="live-pill" id="livePill">
@@ -67,9 +70,9 @@
           </h1>
 
           <p class="hero-lead">
-            A padaria completa da Rua Santa Cruz na Vila Mariana: pães frescos, café da manhã,
-            almoço self-service e à la carte, vitrine de confeitaria e pizzaria noturna no mesmo
-            endereço.
+            A tradicional <strong>San Marino Pães e Doces</strong> na esquina da Rua Santa Cruz com
+            Rua Sucupira: pães frescos, café da manhã, almoço self-service e à la carte, vitrine de
+            confeitaria, pizzaria noturna e <strong>estacionamento na porta</strong>.
           </p>
 
           <div class="hero-actions">
@@ -86,9 +89,9 @@
 
         <div class="hero-visual">
           <div class="hero-card">
-            <img src="img/hero-padaria.jpg" alt="Vitrine de pães artesanais frescos na Padaria San Marino" width="1400" height="933" fetchpriority="high" />
+            <img src="img/hero-padaria.jpg" alt="Vitrine de pães artesanais frescos na San Marino Pães e Doces" width="1400" height="933" fetchpriority="high" />
             <div class="hero-card-bar">
-              <span>Vila Mariana · Próx. Metrô Chácara Klabin</span>
+              <span>Esq. Rua Sucupira · Estacionamento na porta</span>
               <strong>Rua Santa Cruz, 994</strong>
             </div>
           </div>
@@ -124,7 +127,7 @@
 
         <div class="moment-panels">
           <article class="moment-panel is-active" data-panel="manha">
-            <img src="img/cafe-chapa.jpg" alt="Café da manhã completo com pão na chapa e frutas na Padaria San Marino" loading="lazy" />
+            <img src="img/cafe-chapa.jpg" alt="Café da manhã completo com pão na chapa e frutas na San Marino" loading="lazy" />
             <div class="moment-body">
               <span class="moment-tag">Fornada desde as 06h00</span>
               <h3>Café da Manhã Paulistano</h3>
@@ -132,13 +135,13 @@
               <ul>
                 <li>Pão francês, ciabatta, pão de queijo e frios fatiados na hora</li>
                 <li>Lanches na chapa, misto quente, bauru e vitamina natural</li>
-                <li>Atendimento ágil para começar o dia bem antes do trabalho</li>
+                <li>Estacionamento na frente para passar rapidinho antes do trabalho</li>
               </ul>
             </div>
           </article>
 
           <article class="moment-panel" data-panel="almoco">
-            <img src="img/almoco-buffet.jpg" alt="Almoço buffet e pratos executivos na Padaria San Marino" loading="lazy" />
+            <img src="img/almoco-buffet.jpg" alt="Almoço buffet e pratos executivos na San Marino" loading="lazy" />
             <div class="moment-body">
               <span class="moment-tag">Almoço Diário · 11h30 às 15h</span>
               <h3>Restaurante Buffet &amp; À La Carte</h3>
@@ -152,15 +155,15 @@
           </article>
 
           <article class="moment-panel" data-panel="noite">
-            <img src="img/pizza-noite.jpg" alt="Pizza assada na hora no período noturno da Padaria San Marino" loading="lazy" />
+            <img src="img/pizza-noite.jpg" alt="Pizza assada na hora no período noturno da San Marino" loading="lazy" />
             <div class="moment-body">
               <span class="moment-tag">Noite na San Marino · Até 21h30</span>
-              <h3>Pizzaria, Beirutes &amp; Caldos</h3>
-              <p>Chegou cansado em casa? Passe na San Marino para levar ou saborear no salão nossas pizzas assadas na hora, beirutes quentinhos, lanches especiais e sopas.</p>
+              <h3>Pizzaria, Beirutes &amp; Lanches</h3>
+              <p>Chegou cansado em casa? Passe na esquina da Santa Cruz com a Sucupira para levar ou saborear no salão nossas pizzas assadas na hora, beirutes quentinhos, lanches especiais e sopas.</p>
               <ul>
                 <li>Pizzas tradicionais e especiais assadas na hora</li>
                 <li>Beirutes, lanches no prato e porções para dividir</li>
-                <li>Retirada prática no caminho de casa na Rua Santa Cruz</li>
+                <li>Retirada prática no caminho de casa com vagas na porta</li>
               </ul>
             </div>
           </article>
@@ -172,7 +175,7 @@
     <section class="section sweet-section" id="confeitaria">
       <div class="container sweet-grid">
         <div class="sweet-copy">
-          <p class="eyebrow">Confeitaria &amp; Festas</p>
+          <p class="eyebrow">Pães e Doces · Confeitaria</p>
           <h2 class="section-title">Bolos, tortas e salgados para <em>celebrar sem trabalho</em>.</h2>
           <p>
             Nossa vitrine de doces, tortas geladas, carolinas, bolos confeitados e salgadinhos
@@ -191,7 +194,7 @@
     <section class="section order-section" id="encomenda">
       <div class="container order-grid">
         <div class="order-info">
-          <p class="eyebrow eyebrow--light">Encomendas &amp; Atendimento</p>
+          <p class="eyebrow eyebrow--gold">Encomendas &amp; Atendimento</p>
           <h2 class="section-title section-title--light">Encomende seu bolo, kit festa ou pizza com antecedência.</h2>
           <p class="order-lead">
             Preencha os dados ao lado para preparar seu pedido de forma organizada, ou ligue
@@ -236,8 +239,8 @@
       <div class="container local-card">
         <div>
           <p class="eyebrow">Vila Mariana · Chácara Klabin</p>
-          <h2 class="section-title">Rua Santa Cruz, 994 — São Paulo, SP</h2>
-          <p class="local-desc">Aberta todos os dias das 06h00 às 21h30 · Telefone: (11) 5082-2157</p>
+          <h2 class="section-title">Rua Santa Cruz, 994 — Esquina com Rua Sucupira</h2>
+          <p class="local-desc">Aberta todos os dias das 06h00 às 21h30 · Estacionamento próprio na frente · Telefone: (11) 5082-2157</p>
         </div>
         <div class="local-btns">
           <a href="https://www.google.com/maps/search/?api=1&query=Rua+Santa+Cruz+994+Vila+Mariana+Sao+Paulo" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
@@ -253,8 +256,15 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p><strong>San Marino — Padaria, Restaurante &amp; Pizzaria</strong> · Rua Santa Cruz, 994 — Vila Mariana, SP</p>
-      <p>© 2026 San Marino Pães e Doces — Todos os direitos reservados.</p>
+      <div class="footer-brand">
+        <svg viewBox="0 0 210 72" class="sm-logo-svg sm-logo-svg--footer" role="img" aria-label="San Marino Pães e Doces">
+          <text x="61" y="21" fill="#ffffff" font-family="'Nunito', 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="22" letter-spacing="-0.4">San</text>
+          <text x="8" y="53" fill="#ffffff" font-family="'Nunito', 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="44" letter-spacing="-1.2">Marino</text>
+          <text x="86" y="67" fill="#d8b574" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="11.5" letter-spacing="1.4">PÃES E DOCES</text>
+        </svg>
+        <p>Rua Santa Cruz, 994 (Esq. Rua Sucupira) — Vila Mariana, SP · (11) 5082-2157</p>
+      </div>
+      <p class="footer-copy">© 2026 San Marino Pães e Doces — Todos os direitos reservados.</p>
     </div>
   </footer>
 
