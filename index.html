@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Padaria San Marino — Pães, Restaurante &amp; Pizzaria | Rua Santa Cruz, 994</title>
+  <meta
+    name="description"
+    content="San Marino Pães e Doces na Rua Santa Cruz, 994 — Vila Mariana. Padaria, café na chapa, almoço buffet e à la carte, confeitaria e pizzaria à noite. Aberta todos os dias das 6h às 21h30."
+  />
+  <meta name="theme-color" content="#1e1815" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand">
+        <span class="brand-mark">SM</span>
+        <span class="brand-copy">
+          <strong>San Marino</strong>
+          <small>Padaria · Restaurante · Pizzaria</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#momentos">Do Café à Pizza</a>
+        <a href="#confeitaria">Confeitaria &amp; Encomendas</a>
+        <a href="#local">Rua Santa Cruz, 994</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#encomenda" class="btn btn-primary btn-sm">Encomendar</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <div class="mobile-nav-inner">
+        <a href="#momentos">Café, Almoço &amp; Pizzaria</a>
+        <a href="#confeitaria">Vitrine de Doces &amp; Bolos</a>
+        <a href="#encomenda">Fazer Encomenda</a>
+        <a href="#local">Rua Santa Cruz, 994 · (11) 5082-2157</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="topo">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="live-pill" id="livePill">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span id="liveLabel">Todos os dias · 06h00 às 21h30 · Rua Santa Cruz, 994</span>
+          </div>
+
+          <h1 class="hero-title">
+            Do pão na chapa de manhã à <em>pizza quentinha</em> à noite.
+          </h1>
+
+          <p class="hero-lead">
+            A padaria completa da Rua Santa Cruz na Vila Mariana: pães frescos, café da manhã,
+            almoço self-service e à la carte, vitrine de confeitaria e pizzaria noturna no mesmo
+            endereço.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#momentos" class="btn btn-primary">Ver O Que Sai Agora</a>
+            <a href="tel:+551150822157" class="btn btn-outline">Ligar (11) 5082-2157</a>
+          </div>
+
+          <div class="hero-pillars">
+            <div><strong>06h – 11h</strong><span>Café &amp; Chapa</span></div>
+            <div><strong>11h30 – 15h</strong><span>Almoço &amp; Buffet</span></div>
+            <div><strong>18h – 21h30</strong><span>Pizzaria &amp; Lanches</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <img src="img/hero-padaria.jpg" alt="Vitrine de pães artesanais frescos na Padaria San Marino" width="1400" height="933" fetchpriority="high" />
+            <div class="hero-card-bar">
+              <span>Vila Mariana · Próx. Metrô Chácara Klabin</span>
+              <strong>Rua Santa Cruz, 994</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Smart Time-of-Day Switcher (Design Spell) -->
+    <section class="section moments-section" id="momentos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">3 Momentos em Um Só Lugar</p>
+            <h2 class="section-title">Acompanhamos o seu dia <em>inteiro</em>.</h2>
+          </div>
+          <p class="section-desc">
+            Toque no horário abaixo para ver o que preparamos fresquinho em cada período do dia na
+            San Marino.
+          </p>
+        </div>
+
+        <div class="moment-tabs" role="tablist">
+          <button type="button" class="moment-btn is-active" data-moment="manha" role="tab" aria-selected="true">
+            Manhã · Café &amp; Chapa (06h–11h)
+          </button>
+          <button type="button" class="moment-btn" data-moment="almoco" role="tab" aria-selected="false">
+            Almoço · Buffet &amp; Pratos (11h30–15h)
+          </button>
+          <button type="button" class="moment-btn" data-moment="noite" role="tab" aria-selected="false">
+            Noite · Pizzaria &amp; Lanches (18h–21h30)
+          </button>
+        </div>
+
+        <div class="moment-panels">
+          <article class="moment-panel is-active" data-panel="manha">
+            <img src="img/cafe-chapa.jpg" alt="Café da manhã completo com pão na chapa e frutas na Padaria San Marino" loading="lazy" />
+            <div class="moment-body">
+              <span class="moment-tag">Fornada desde as 06h00</span>
+              <h3>Café da Manhã Paulistano</h3>
+              <p>Pão francês crocante saindo toda hora, pão na chapa com manteiga ou requeijão na saída, ovos mexidos, tapiocas, pães integrais, sucos naturais e café expresso tirado na hora.</p>
+              <ul>
+                <li>Pão francês, ciabatta, pão de queijo e frios fatiados na hora</li>
+                <li>Lanches na chapa, misto quente, bauru e vitamina natural</li>
+                <li>Atendimento ágil para começar o dia bem antes do trabalho</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="moment-panel" data-panel="almoco">
+            <img src="img/almoco-buffet.jpg" alt="Almoço buffet e pratos executivos na Padaria San Marino" loading="lazy" />
+            <div class="moment-body">
+              <span class="moment-tag">Almoço Diário · 11h30 às 15h</span>
+              <h3>Restaurante Buffet &amp; À La Carte</h3>
+              <p>Comida caseira variada todo dia para quem trabalha ou mora na Vila Mariana: buffet self-service por quilo com saladas frescas, grelhados na hora e pratos feitos caprichados.</p>
+              <ul>
+                <li>Buffet completo com opções de carnes, peixes, massas e saladas</li>
+                <li>Pratos à la carte preparados na hora (filé, parmegiana, executivos)</li>
+                <li>Sucos naturais e sobremesas da nossa própria confeitaria</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="moment-panel" data-panel="noite">
+            <img src="img/pizza-noite.jpg" alt="Pizza assada na hora no período noturno da Padaria San Marino" loading="lazy" />
+            <div class="moment-body">
+              <span class="moment-tag">Noite na San Marino · Até 21h30</span>
+              <h3>Pizzaria, Beirutes &amp; Caldos</h3>
+              <p>Chegou cansado em casa? Passe na San Marino para levar ou saborear no salão nossas pizzas assadas na hora, beirutes quentinhos, lanches especiais e sopas.</p>
+              <ul>
+                <li>Pizzas tradicionais e especiais assadas na hora</li>
+                <li>Beirutes, lanches no prato e porções para dividir</li>
+                <li>Retirada prática no caminho de casa na Rua Santa Cruz</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bakery & Confeitaria -->
+    <section class="section sweet-section" id="confeitaria">
+      <div class="container sweet-grid">
+        <div class="sweet-copy">
+          <p class="eyebrow">Confeitaria &amp; Festas</p>
+          <h2 class="section-title">Bolos, tortas e salgados para <em>celebrar sem trabalho</em>.</h2>
+          <p>
+            Nossa vitrine de doces, tortas geladas, carolinas, bolos confeitados e salgadinhos
+            está pronta tanto para a sobremesa do dia quanto para encomendas de aniversários e
+            reuniões na Vila Mariana.
+          </p>
+          <a href="#encomenda" class="btn btn-primary">Solicitar Encomenda</a>
+        </div>
+        <div class="sweet-media">
+          <img src="img/confeitaria.jpg" alt="Vitrine de bolos e tortas finas da confeitaria San Marino" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Order / Contact Form -->
+    <section class="section order-section" id="encomenda">
+      <div class="container order-grid">
+        <div class="order-info">
+          <p class="eyebrow eyebrow--light">Encomendas &amp; Atendimento</p>
+          <h2 class="section-title section-title--light">Encomende seu bolo, kit festa ou pizza com antecedência.</h2>
+          <p class="order-lead">
+            Preencha os dados ao lado para preparar seu pedido de forma organizada, ou ligue
+            diretamente no balcão da Rua Santa Cruz pelo telefone <strong>(11) 5082-2157</strong>.
+          </p>
+        </div>
+
+        <form class="order-form" id="smForm" novalidate>
+          <h3>Enviar Pedido / Consulta</h3>
+          <div class="field">
+            <label for="smName">Seu nome</label>
+            <input type="text" id="smName" placeholder="Ex.: Fernando Costa" required />
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="smService">O que você precisa?</label>
+              <select id="smService">
+                <option value="Encomenda de Bolo / Torta Confeitada">Bolo / Torta Confeitada</option>
+                <option value="Kit Festa (Salgados + Doces + Bolo)">Kit Festa / Salgados</option>
+                <option value="Coffee Break para Escritório">Coffee Break para Escritório</option>
+                <option value="Encomenda de Pizzas / Lanches">Pizzas / Lanches à Noite</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="smDate">Data prevista</label>
+              <input type="date" id="smDate" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="smDetails">Detalhes do pedido</label>
+            <input type="text" id="smDetails" placeholder="Ex.: Bolo de 2kg de prestígio para sábado às 16h" />
+          </div>
+          <p class="form-err" id="smErr" role="alert"></p>
+          <button type="submit" class="btn btn-primary btn-full">Enviar Solicitação no WhatsApp</button>
+          <p class="form-note">Também atendemos no telefone fixo: (11) 5082-2157.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section class="section local-section" id="local">
+      <div class="container local-card">
+        <div>
+          <p class="eyebrow">Vila Mariana · Chácara Klabin</p>
+          <h2 class="section-title">Rua Santa Cruz, 994 — São Paulo, SP</h2>
+          <p class="local-desc">Aberta todos os dias das 06h00 às 21h30 · Telefone: (11) 5082-2157</p>
+        </div>
+        <div class="local-btns">
+          <a href="https://www.google.com/maps/search/?api=1&query=Rua+Santa+Cruz+994+Vila+Mariana+Sao+Paulo" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Abrir no Google Maps
+          </a>
+          <a href="tel:+551150822157" class="btn btn-outline">
+            Ligar (11) 5082-2157
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>San Marino — Padaria, Restaurante &amp; Pizzaria</strong> · Rua Santa Cruz, 994 — Vila Mariana, SP</p>
+      <p>© 2026 San Marino Pães e Doces — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
